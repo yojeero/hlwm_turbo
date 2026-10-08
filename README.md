@@ -158,7 +158,7 @@ chsh -s $(command -v fish)
 > [!NOTE]
 > Create folder **Screen** for saving screenshots via maim.
 
-### 🐧 Login TTY
+### Login TTY
 
 ### x11 wm
 
@@ -183,12 +183,12 @@ if status is-login
 end
 ```
 
-### 🐧 Login x11 wm
+### Login x11 wm
 
 > [!TIP]
 > Arch Linux > login > pass
 
-### 🐧 x11/wayland wm
+### x11/wayland wm
 
 #### .xinitrc
 
@@ -244,7 +244,7 @@ if status is-interactive; and test (tty) = "/dev/tty1"
 end
 ```
 
-### 🐧 Login x11/wayland wm
+### Login x11/wayland wm
 
     ├── [1] herbstluftwm (X11)
     ├── [2] Sway (Wayland)
